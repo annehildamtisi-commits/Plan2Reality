@@ -8,7 +8,19 @@ Built for **HackMint** (Problem ID: HACM006).
 
 > `Blueprint image → Image processing → Feature extraction → JSON (metres) → 3D reconstruction → Interactive navigation`
 
-<!-- Add a screenshot or GIF here, e.g. ![Demo](docs/demo.gif) -->
+## Screenshots
+
+**Dashboard**
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+**3D model with spatial assistant**
+
+![3D model](docs/screenshots/3d-model.png)
+
+**Asking the assistant a question**
+
+![Spatial assistant](docs/screenshots/assistant.png)
 
 ---
 
