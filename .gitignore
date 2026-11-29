@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.db
+.secret
+uploads/*.png
+node_modules/
+dist/

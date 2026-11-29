@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+opencv-python
+numpy
+python-multipart
+pydantic
+# optional: pytesseract (needs Tesseract installed) for unusual fonts
